@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Alena Bogdashkina, Frontend Developer. HTML, CSS, JavaScript projects.">
+
+    <title>Alena Bogdashkina | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__container">
+                <a class="header__logo" href="#">
+                    A.
+                </a>
+
+                <nav class="header__navigation">
+                    <ul class="header__menu">
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="#skills" data-i18n="menu.skills">
+                                Skills
+                            </a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="#projects" data-i18n="menu.projects">
+                                Projects
+                            </a>
+                        </li>
+                        <li class="header__menu-item">
+                            <a class="header__menu-link" href="#contact" data-i18n="menu.contact">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header__language">
+                    <button class="header__language-button" type="button" data-language="ru">
+                        RU
+                    </button>
+                    <span class="header__language-divider">|</span>
+                    <button class="header__language-button header__language-button--active" type="button"
+                        data-language="en">
+                        EN
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <section class="hero">
+            <div class="hero__aurora"></div>
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span data-i18n="hero.firstName">ALENA</span><br>
+                        <span data-i18n="hero.lastName">BOGDASHKINA</span>
+                    </h1>
+                    <h2 class="hero__subtitle" data-i18n="hero.subtitle">
+                        Junior Frontend Developer
+                    </h2>
+                    <p class="hero__description" data-i18n="hero.description">
+                        Learning, building and improving every day.
+                    </p>
+                    <div class="hero__buttons">
+                        <a class="hero__button hero__button--primary" href="#projects" data-i18n="hero.projectsButton">
+                            View Projects
+                        </a>
+                        <a class="hero__button hero__button--secondary" href="https://github.com/AlenaGennadevna"
+                            target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="hero__aurora"></div>
+            <div class="container">
+                <h2 class="section-title" data-i18n="skills.title">
+                    Skills
+                </h2>
+                <div class="skills__grid">
+                    <div class="skills__card">HTML5</div>
+                    <div class="skills__card">CSS3</div>
+                    <div class="skills__card">JavaScript</div>
+                    <div class="skills__card">Git</div>
+                    <div class="skills__card">PostgreSQL</div>
+                    <div class="skills__card">Linux</div>
+                    <div class="skills__card">Figma</div>
+                    <div class="skills__card">BEM</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="container">
+
+                <h2 class="section-title" data-i18n="projects.title">
+                    Projects
+                </h2>
+
+                <div class="projects__grid">
+
+                    <!-- Dior Landing -->
+                    <article class="project-card">
+
+                        <img class="project-card__image" src="./images/dior-preview.png" alt="Dior Landing preview">
+
+                        <div class="project-card__content">
+
+                            <h3 class="project-card__title">
+                                Dior Landing
+                            </h3>
+
+                            <p class="project-card__description" data-i18n="projects.diorDescription">
+                                Premium landing page created from a Figma design.
+                            </p>
+
+                            <p class="project-card__stack">
+                                HTML • CSS • JavaScript • Swiper.js
+                            </p>
+
+                            <div class="project-card__links">
+
+                                <a class="hero__button hero__button--secondary"
+                                    href="https://alenagennadevna.github.io/dior-landing/" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                </a>
+
+                                <a class="hero__button hero__button--primary"
+                                    href="https://github.com/AlenaGennadevna/dior-landing" target="_blank"
+                                    rel="noopener noreferrer">
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Roses & Chocolate -->
+                    <article class="project-card">
+
+                        <img class="project-card__image" src="./images/roses-preview.png"
+                            alt="Roses & Chocolate Landing preview">
+
+                        <div class="project-card__content">
+
+                            <h3 class="project-card__title">
+                                Roses & Chocolate
+                            </h3>
+
+                            <p class="project-card__description" data-i18n="projects.rosesDescription">
+                                Commercial landing page with responsive layout.
+                            </p>
+
+                            <p class="project-card__stack">
+                                HTML • CSS • JavaScript • Swiper.js
+                            </p>
+
+                            <div class="project-card__links">
+
+                                <a class="hero__button hero__button--secondary"
+                                    href="https://alenagennadevna.github.io/roses-chocolate-landing/" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                </a>
+
+                                <a class="hero__button hero__button--primary"
+                                    href="https://github.com/AlenaGennadevna/roses-chocolate-landing" target="_blank"
+                                    rel="noopener noreferrer">
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- ToDo App -->
+                    <article class="project-card">
+
+                        <img class="project-card__image" src="./images/todo-preview.png" alt="ToDo App preview">
+
+                        <div class="project-card__content">
+
+                            <h3 class="project-card__title">
+                                ToDo App
+                            </h3>
+
+                            <p class="project-card__description" data-i18n="projects.todoDescription">
+                                Task management application using Local Storage.
+                            </p>
+
+                            <p class="project-card__stack">
+                                HTML • CSS • JavaScript • Local Storage
+                            </p>
+
+                            <div class="project-card__links">
+
+                                <a class="hero__button hero__button--secondary"
+                                    href="https://alenagennadevna.github.io/todo-list/" target="_blank"
+                                    rel="noopener noreferrer">
+                                    Live Demo
+                                </a>
+
+                                <a class="hero__button hero__button--primary"
+                                    href="https://github.com/AlenaGennadevna/todo_list" target="_blank"
+                                    rel="noopener noreferrer">
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="hero__aurora"></div>
+            <div class="container">
+                <h2 class="section-title" data-i18n="contact.title">
+                    Contact
+                </h2>
+                <p class="contact__description" data-i18n="contact.description">
+                    Have a project or job opportunity?
+                    Let's get in touch.
+                </p>
+                <div class="contact__list">
+                    <a class="contact__item" href="mailto:alenabogdaskina38540@gmail.com">
+                        <span class="contact__label">
+                            Email
+                        </span>
+                        <span class="contact__value">
+                            alenabogdaskina38540@gmail.com
+                        </span>
+                    </a>
+                    <a class="contact__item" href="https://t.me/Alena_Genadevna" target="_blank"
+                        rel="noopener noreferrer">
+                        <span class="contact__label">
+                            Telegram
+                        </span>
+                        <span class="contact__value">
+                            Alena_Genadevna
+                        </span>
+                    </a>
+                    <a class="contact__item" href="https://github.com/AlenaGennadevna" target="_blank"
+                        rel="noopener noreferrer">
+                        <span class="contact__label">
+                            GitHub
+                        </span>
+                        <span class="contact__value">
+                            AlenaGennadevna
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">
+                © Alena Bogdashkina. Built with HTML, CSS & JavaScript.
+            </p>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
