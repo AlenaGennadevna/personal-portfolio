@@ -10,7 +10,7 @@ The website showcases my projects, technical skills and contact information in a
 
 ## Preview
 
-![Portfolio Preview](./image/preview.png)
+![Portfolio Preview](./images/preview.png)
 
 ## Features
 
