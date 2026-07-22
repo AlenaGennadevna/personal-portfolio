@@ -27,7 +27,10 @@ The website showcases my projects, technical skills and contact information in a
 - HTML5
 - CSS3
 - JavaScript (ES6)
-- BEM
+- Responsive Design
+- Flexbox
+- CSS Grid
+- BEM Methodology
 
 ## Project Structure
 
